@@ -2,7 +2,7 @@
 
 ## Welcome to the greenMapProject wiki!
 
-We creating an application that will be a "Green Map", that will map places and facilities related to the environment such as recycling facilities, public gardens, fruit trees etc.
+We creating an application that will be a "Green Map", that will map places and facilities related to the environment such as recycling facilities, public gardens, fruit trees etc. to the welfare of the residents and to get them involved in environmental activities around the neighborhood.
 
 
 ## Go to
