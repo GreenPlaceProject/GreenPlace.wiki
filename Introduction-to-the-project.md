@@ -1,4 +1,4 @@
-# Project in community service for Jerusalem Green Foundation
+## Project in community service for Jerusalem Green Foundation
 
 ###  :seedling: About the Jerusalem Green Foundation
 The JGF promotes environmental, social, and economic sustainability in and around Jerusalem through the support of grassroots community initiatives, working with Jerusalem's diverse communities, and reaching out to lovers of Jerusalem around the world. 
