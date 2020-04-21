@@ -52,9 +52,11 @@ Use Case Templates
 **Actors:**     Users, Firebase DB   
 **Pre-Conditions:**			Registration to the application  
 **Basic Flow:**  
-
-	1. The system validates the username & password and logs the user into the system.
-	2. The system displays the main screen.		
+1. A login screen is displayed        
+2. User enter his username & password and enter 'Login' button       
+3. The system validates the username & password and logs the user into the system       
+4. The system displays the main screen       
+		
 	
 **Alternate Flow:**			N/A, the user can continue to use the application as guest.  
 **Exception Flow:**			_Invalid Name / Password:_ If in the basic flow the system cannot validate the username & password - is invalid, and error message is displayed. The actor can type in a new name or password or choose to cancel the operation, at which point the use case ends.  
