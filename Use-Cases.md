@@ -3,22 +3,23 @@
 # Use Cases Templates
 
 
-Name: 				Register
-Brief Description: 		Sign up to the system as a user
-Actors:				User,Fire-Base
-Pre-Conditions:			N/A
-Basic Flow:
-				1.Write user-name.
-				2.Write password 4-8 symbols.
-				3.Write password again (confirmation).
-				4.Write email address.
-				5.Click "make a new user".
-				6.System confirms valid inputs.
-				7.A confirmation number is sent to the email.
-				8.If the user did not receive the e-mail, send again. ***
-				9.The user writes the confirmation number.
-				10.The system confirms the number and signing up is finished.				
+**Name:**			Register   
+**Brief Description:** 		Sign up to the system as a user
+**Actors:**     User,  Fire-Base   
+**Pre-Conditions:**			N/A  
+**Basic Flow:**  
 
-Alternate Flow:			N/A
-Exception Flow:			N/A
-Post-Condition:			A new User is added to the system and returns to the main screen.
+		1.The user writes user-name.  
+		2.The user writes a password, the length is between 4 to 8.  
+		3.The user rewrites the password again for confirmation.  
+		4.The user writes his e-mail address.  
+		5.The user clicks on "make a new user" button.  
+		6.The system confirms that the inputs are valid.  
+		7.A confirmation number is sent to the email.  
+		8.If the user did not receive the e-mail, a new confirmation code will be sent again.  
+		9.The user writes the confirmation number.  
+		10.The system confirms the number and signing up is finished.		 		
+**Alternate Flow:**			N/A.  
+**Exception Flow:**			N/A.  
+**Post-Condition:**			A new User is added to the system and returns to the main screen.  
+***
