@@ -2,9 +2,15 @@
 
 # Use Cases Templates
 
-## Name Register
-### Actors: Users
-Pre-conditions: None
-Basic Flow:
-Post-condition:
 
+## Name:
+## Brief Description:
+## Actors:
+## Pre-conditions:
+## Basic Flow:
+              1. 
+              2. 
+## Post-condition:
+## Alternate Flow:
+## Exception Flows:
+## Post Conditions:
