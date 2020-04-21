@@ -1,7 +1,7 @@
 ![Use Cases Diagram](https://user-images.githubusercontent.com/63249516/79688791-5e0f9080-8259-11ea-99df-8aa326936b85.jpeg)
 
-# Use Cases Templates
-
+Use Case Templates
+---
 
 **Name:**			Register   
 **Brief Description:** 		Sign up to the system as a user
@@ -21,5 +21,9 @@
 		10.The system confirms the number and signing up is finished.		 		
 **Alternate Flow:**			N/A.  
 **Exception Flow:**			N/A.  
-**Post-Condition:**			A new User is added to the system and returns to the main screen.  
-***
+**Post-Condition:**			A new User is added to the system and returns to the main screen. 
+ 
+---
+
+Name:	Register  
+
