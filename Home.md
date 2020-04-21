@@ -10,3 +10,4 @@ We creating an application that will be a "Green Map", that will map places and 
 * [Introduction to the project](https://github.com/greenMapProject/greenMapProject/wiki/Introduction-to-the-project)
 * [Use cases diagram](https://github.com/greenMapProject/greenMapProject/wiki/Use-Cases)
 * [Requirements](https://github.com/greenMapProject/greenMapProject/wiki/Requirements)
+* [Risk managment](https://github.com/greenMapProject/greenMapProject/wiki/Risk-Managment)
