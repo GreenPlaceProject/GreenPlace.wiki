@@ -5,8 +5,8 @@ Use Case Templates
 
 **Name:**			Register   
 **Brief Description:** 		Sign up to the system as a user         
-**Actors:**     User,  Fire-Base   
-**Pre-Conditions:**			N/A  
+**Actors:**                     User,  Fire-Base   
+**Pre-Conditions:**		N/A  
 **Basic Flow:**  
 
 	1.The user writes user-name.  
@@ -21,7 +21,7 @@ Use Case Templates
 	10.The system confirms the number and signing up is finished.		 		
 **Alternate Flow:**			N/A.  
 **Exception Flow:**			N/A.  
-**Post-Condition:**			A new User is added to the system and returns to the main screen. 
+**Post-Condition:**			A new user is added to the system and returns to the main screen. 
  
 ---
 
@@ -43,7 +43,7 @@ Use Case Templates
 |  | 10.The system confirms the number and signing up is finished |
 | Alternate Flow | N/A |
 | Exception Flow | N/A | 
-| Post-Condition | A new User is added to the system and returns to the main screen |
+| Post-Condition | A new user is added to the system and returns to the main screen |
 
 ---
 
@@ -53,12 +53,12 @@ Use Case Templates
 **Pre-Conditions:**			Registration to the application  
 **Basic Flow:**  
 
-	1. The system validates the username & password and logs the user into the system
-	2. The system displays the main screen		
+	1. The system validates the username & password and logs the user into the system.
+	2. The system displays the main screen.		
 	
-**Alternate Flow:**			N/A, the user can continue to use the application as guest  
-**Exception Flow:**			_Invalid Name / Password:_ If in the basic flow the system cannot validate the username & password - is invalid, and error message is displayed. The actor can type in a new name or password or choose to cancel the operation, at which point the use case ends  
-**Post-Condition:**			The system displays the main screen and the user is able to operate the "Add a location in the map", "Update a location in the map" and "Delete a location in the map" use cases
+**Alternate Flow:**			N/A, the user can continue to use the application as guest.  
+**Exception Flow:**			_Invalid Name / Password:_ If in the basic flow the system cannot validate the username & password - is invalid, and error message is displayed. The actor can type in a new name or password or choose to cancel the operation, at which point the use case ends.  
+**Post-Condition:**			The system displays the main screen and the user is able to operate the "Add a location in the map", "Update a location in the map" and "Delete a location in the map" use cases.
  
 ---
 
