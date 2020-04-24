@@ -44,7 +44,21 @@ Use Case Templates
  
 ---
 
-search by category
+**Name:**			Search by category.   
+**Brief Description:** 		The user can filter places on the map by choosing specific category (for example: composter, fruit tree….).        
+**Actors:**     User, Firebase DB.  
+**Pre-Conditions:**			N/A.  
+**Basic Flow:**  
+1. The application display the map.        
+2. The user filter places on the map by choosing category.        
+3. The user enter 'filter' button.      
+4. The map display only the places in this category.       
+		
+	
+**Alternate Flow:**			N/A.  
+**Exception Flow:**			N/A.  
+**Post-Condition:**			The map display only the places in this category.
+
 
 
 
@@ -58,7 +72,22 @@ add
 
 ---
 
-update
+**Name:**			Update a location in the map.
+**Brief Description:** 		A register user can update location by add or change details about this location, change it category…        
+**Actors:**     User, Firebase DB.   
+**Pre-Conditions:**			The user need to register and login to the application.  
+**Basic Flow:**  
+1. The user choose location on the map.        
+2. The user press the 'edit' button.      
+3. The user update the details.      
+4. The user press the 'update' button.
+5. A confirm message display to the user.
+6. The system update the map.       
+		
+	
+**Alternate Flow:**			N/A.  
+**Exception Flow:**			N/A.       
+**Post-Condition:**			The system display the updated map..
 
 
 
