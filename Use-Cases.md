@@ -61,22 +61,22 @@ Use Case Templates
 
 ---
 
-**Name:**                               Add a location in the map.
-**Brief Description:**                  A registered user can add locations on the map.
-**Actors:**                             User, Firebase DB.
-**Pre-Conditions:**                     Registration and login to the application.
-**Basic Flow:**
-1.The user press on a location in the map.
-2.The user press the 'pin' button.
-3.The system lets the user choose the category the location is belong to.
-4.A confirm message display to the user.
-5.The user press the 'ok' button.
-6.The system adds the location and the location's details from the DB.
-7.The system lets the user to choose to add additional information about the location.
-8.The system display confirm message: "the location has been added to the map successfully".
-**Alternate Flow:**                     N/A.
-**Exception Flow:**                     In any case of an error the system displays the message: "Error: cannot add the location, please try again".
-**Post-Condition:**                     The location will appear on the map.
+**Name:**			Add a location in the map.   
+**Brief Description:** 		A registered user can add locations on the map.       
+**Actors:**     User, Firebase DB.   
+**Pre-Conditions:**			Registration and login to the application.  
+**Basic Flow:**  
+1. The user press a location in the map.        
+2. The user press the 'delete' button.       
+3. A confirm message display to the user.       
+4. The user press the 'ok' button.
+5. The system deletes the location and the location's details from the DB.
+6. The system display confirm message: "the location deleted from the map successfully ".       
+		
+	
+**Alternate Flow:**			N/A.  
+**Exception Flow:**			In any case of an error the system displays the message: "Error: cannot delete the location, please try again".       
+**Post-Condition:**			The location will disappear from the map.
 
 ---
 
