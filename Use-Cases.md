@@ -7,44 +7,24 @@ Use Case Templates
 **Brief Description:** 		Sign up to the system as a user         
 **Actors:**                     User,  Fire-Base   
 **Pre-Conditions:**		N/A  
-**Basic Flow:**  
+**Basic Flow:**
+  
+1. The user writes user-name.     
+2. The user writes a password, the length is between 4 to 8.     
+3. The user rewrites the password again for confirmation.     
+4. The user writes his e-mail address.     
+5. The user clicks on "make a new user" button.     
+6. The system confirms that the inputs are valid.    
+7. A confirmation number is sent to the email.    
+8. If the user did not receive the e-mail, a new confirmation code will be sent again.    
+9. The user writes the confirmation number.    
+10. The system confirms the number and signing up is finished.	  	 		
 
-	1.The user writes user-name.  
-	2.The user writes a password, the length is between 4 to 8.  
-	3.The user rewrites the password again for confirmation.  
-	4.The user writes his e-mail address.  
-	5.The user clicks on "make a new user" button.  
-	6.The system confirms that the inputs are valid.  
-	7.A confirmation number is sent to the email.  
-	8.If the user did not receive the e-mail, a new confirmation code will be sent again.  
-	9.The user writes the confirmation number.  
-	10.The system confirms the number and signing up is finished.		 		
+
 **Alternate Flow:**			N/A.  
 **Exception Flow:**			N/A.  
 **Post-Condition:**			A new user is added to the system and returns to the main screen. 
  
----
-
-| Name | Register   |
-| ---  | ---  |
-| Brief Description | Sign up to the system as a user |
-| Actors | User,  Fire-Base |
-| Pre-Conditions | N/A |
-| Basic Flow |  |
-|  | 1.The user writes user-name |
-|  | 2.The user writes a password, the length is between 4 to 8 |
-|  | 3.The user rewrites the password again for confirmation |
-|  | 4.The user writes his e-mail address |
-|  | 5.The user clicks on "make a new user" button |
-|  | 6.The system confirms that the inputs are valid |
-|  | 7.A confirmation number is sent to the email |
-|  | 8.If the user did not receive the e-mail, a new confirmation code will be sent again |
-|  | 9.The user writes the confirmation number |
-|  | 10.The system confirms the number and signing up is finished |
-| Alternate Flow | N/A |
-| Exception Flow | N/A | 
-| Post-Condition | A new user is added to the system and returns to the main screen |
-
 ---
 
 **Name:**			Login   
@@ -64,5 +44,46 @@ Use Case Templates
  
 ---
 
-  
+search by category
+
+
+
+---
+
+add
+
+
+
+
+
+---
+
+update
+
+
+
+---
+
+**Name:**			Delete a location in the map.   
+**Brief Description:** 		A registered user can delete a locations from the map.        
+**Actors:**     User, Firebase DB.   
+**Pre-Conditions:**			Registration and login to the application.  
+**Basic Flow:**  
+1. The user press a location in the map.        
+2. The user press the 'delete' button.       
+3. A confirm message display to the user.       
+4. The user press the 'ok' button.
+5. The system deletes the location and the location's details from the DB.
+6. The system display confirm message: "the location deleted from the map successfully ".       
+		
+	
+**Alternate Flow:**			N/A.  
+**Exception Flow:**			In any case of an error the system displays the message: "Error: cannot delete the location, please try again".       
+**Post-Condition:**			The location will disappear from the map.
+
+
+
+
+
+
 
