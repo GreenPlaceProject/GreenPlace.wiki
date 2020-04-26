@@ -75,21 +75,21 @@ Use Case Templates
 
 ---
 
-**Name:**			Update a location in the map.  
-**Brief Description:** 		A register user can update location by add or change details about this location, change it category…        
+**Name:**			Update a location on the map.  
+**Brief Description:** 		Registered users update a location on the map.A register user can update location by add or change details about this location, change it category…        
 **Actors:**     User, Firebase DB.   
-**Pre-Conditions:**			The user need to register and login to the application.  
+**Pre-Conditions:**			Login to the application. 
 **Basic Flow:**  
-1. The user choose location on the map.        
+1. The user choose a pinned location on the map.       
 2. The user press the 'edit' button.      
 3. The user update the details.      
 4. The user press the 'update' button.
 5. A confirm message display to the user.
-6. The system update the map.       
+6. The user press the 'ok' button to confirm the update.     
 		
 	
 **Alternate Flow:**			N/A.  
-**Exception Flow:**			N/A.       
+**Exception Flow:**			In any case of an error the system displays the message.       
 **Post-Condition:**			The system display the updated map..
 
 
