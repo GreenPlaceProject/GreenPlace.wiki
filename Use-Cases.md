@@ -1,4 +1,4 @@
-![Use Cases Diagram](https://user-images.githubusercontent.com/63249516/79688791-5e0f9080-8259-11ea-99df-8aa326936b85.jpeg)
+![Use Cases Diagram](https://user-images.githubusercontent.com/63057300/80966125-8d5afb80-8e1c-11ea-8750-2c2f81ef7ef1.jpeg)
 
 Use Case Templates
 ---
