@@ -7,8 +7,8 @@ We creating an application that will be a "Green Map", that will map places and 
 
 ## Go to
 
-* [Introduction to the project](https://github.com/greenMapProject/greenMapProject/wiki/Introduction-to-the-project)
-* [Team Members](https://github.com/greenMapProject/greenMapProject/wiki/Team-members)  
+* [Introduction to the project](https://github.com/greenMapProject/greenMapProject/wiki/Introduction-to-the-project) 
 * [Use case diagram](https://github.com/greenMapProject/greenMapProject/wiki/Use-Cases)
 * [Requirements](https://github.com/greenMapProject/greenMapProject/wiki/Requirements)
-* [Risk managment](https://github.com/greenMapProject/greenMapProject/wiki/Risk-Managment)
+* [Risk managment](https://github.com/greenMapProject/greenMapProject/wiki/Risk-Managment)    
+* [Team Members](https://github.com/greenMapProject/greenMapProject/wiki/Team-members) 
