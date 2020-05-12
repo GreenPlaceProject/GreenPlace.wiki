@@ -113,10 +113,12 @@ Use Case Templates
 	
 **Alternate Flow:**			N/A  
 **Exception Flow:**			In any case of an error the system displays an error message.       
-**Post-Condition:**			The location will disappear from the map.
-
-
-
+**Post-Condition:**			The location will disappear from the map.  
+  
+  
+**High Level Architecture**
+---
+![architecture](https://user-images.githubusercontent.com/63057300/81668513-74ba9900-944d-11ea-88ed-d8f7444d5391.png)
 
 
 
