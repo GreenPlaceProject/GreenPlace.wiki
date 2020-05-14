@@ -118,8 +118,9 @@ Use Case Templates
   
 **High Level Architecture**
 ---
-![architecture](https://user-images.githubusercontent.com/63057300/81668513-74ba9900-944d-11ea-88ed-d8f7444d5391.png)
+![High Level Architecture](https://user-images.githubusercontent.com/63538974/81972770-c3258e80-962b-11ea-82a1-950e94e515a2.jpg)
 
-
-
+**Use Case UML**
+---
+![Use Case UML](https://user-images.githubusercontent.com/63538974/81971398-af792880-9629-11ea-814f-88341e1d9485.jpg)
 
